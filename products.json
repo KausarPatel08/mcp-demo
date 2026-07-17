@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "price": 55000,
+        "stock": 15,
+        "discount": "10%",
+        "combo_offer": "Laptop Bag + Wireless Mouse"
+    },
+    {
+        "id": 2,
+        "name": "Mouse",
+        "price": 799,
+        "stock": 50,
+        "discount": "5%",
+        "combo_offer": "Mouse Pad"
+    },
+    {
+        "id": 3,
+        "name": "Keyboard",
+        "price": 1499,
+        "stock": 25,
+        "discount": "15%",
+        "combo_offer": "Wrist Rest"
+    },
+    {
+        "id": 4,
+        "name": "iPhone",
+        "price": 100,
+        "stock": 20,
+        "discount": "5%",
+        "combo_offer": "AirPods"
+    },
+    {
+        "id": 5,
+        "name": "Earphone",
+        "price": 500,
+        "stock": 25,
+        "discount": "10%",
+        "combo_offer": "Earphone Case"
+    }
+]
