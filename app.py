@@ -2,7 +2,7 @@ import asyncio
 import json
 import os
 import re
-# Day 1 of learning GitHub Basics Command
+# Day 1 of learning GitHub Basics Command and more
 from dotenv import load_dotenv
 from flask import Flask, jsonify, render_template, request
 from groq import Groq
